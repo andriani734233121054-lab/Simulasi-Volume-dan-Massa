@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulasi Volume dan Massa</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2>Simulasi Volume dan Massa</h2>
+
+<div class="scene">
+
+  <div class="ground"></div>
+
+  <div class="tank" id="tank">
+    <div class="water" id="water"></div>
+  </div>
+
+  <!-- BALOK -->
+  <div class="block big" id="B">B<br><span></span></div>
+  <div class="block" id="A">A<br><span></span></div>
+  <div class="block medium" id="D">D<br><span></span></div>
+  <div class="block small" id="C">C<br><span></span></div>
+
+</div>
+
+<div class="control">
+  <label>Massa: <span id="massValue">5</span> kg</label><br>
+  <input type="range" id="massSlider" min="1" max="10" value="5" step="0.1">
+</div>
+
+<!-- AUDIO -->
+<audio id="dragSound" preload="auto">
+  <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_115b9b3f60.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="splashSound" preload="auto">
+  <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_7f3b2c4e1b.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
